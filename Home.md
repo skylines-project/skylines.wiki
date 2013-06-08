@@ -1,1 +1,7 @@
-Welcome to the skylines wiki!
+Welcome to the SkyLines wiki!
+
+This is a place for brainstorming and developing new ideas. Feel free to add new pages if you have good ideas!
+
+Current documented ideas:
+
+* [Achievements](Achievements)
