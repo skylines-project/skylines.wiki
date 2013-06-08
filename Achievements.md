@@ -28,9 +28,9 @@ Here are two lists of ideas how these achievements could look like:
 
 * Silver-C: Altitude gain over 1000m, Declared 1-leg Distance over 50km, Duration over 5h
 * Gold-C: Altitude gain over 3000m, Declared ?-leg Distance over 300km, Duration over 5h
-* Distance Diamond: Gold-C, Declared ?-leg Distance over 500km
-* Target (?) Diamond: Gold-C, Declared 2-leg or 3-leg Distance over 300km
-* Altitude Diamond: Gold-C, Altitude gain over 5000m
+* Distance Diamond: Silver-C, Declared ?-leg Distance over 500km
+* Target (?) Diamond: Silver-C, Declared 2-leg or 3-leg Distance over 300km
+* Altitude Diamond: Silver-C, Altitude gain over 5000m
 
 ----
 
