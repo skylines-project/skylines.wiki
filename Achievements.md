@@ -32,6 +32,8 @@ Here are two lists of ideas how these achievements could look like:
 * Goal Distance Diamond: Silver-C, Declared 2-leg or 3-leg Distance over 300km
 * Height Diamond: Silver-C, Altitude gain over 5000m
 
+(source: http://www.fai.org/igc-our-sport/badges-and-diplomas)
+
 ----
 
 Feel free to add more items to the list if you have good ideas!
