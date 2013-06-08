@@ -18,11 +18,16 @@ Here are two lists of ideas how these achievements could look like:
 * 2-leg Distance of more than 50km, 100km, 200km, 300km, 500km, 750km, 1000km
 * Triangle of more than 50km, 100km, 200km, 300km, 500km, 750km, 1000km
 * Flight duration of more than 3h, 5h, 7h, 10h, 12h, 15h
-* Maximum reached altitude over 1000m, 2000m, 3000m, 4000m, 5000m
+* Altitude gain over 1000m, 2000m, 3000m, 4000m, 5000m
 * First outlanding, 3rd, 5th, 10th, ...
 * Circling percentage on a long flight (> 300km) under 30%, 25%, 20%, 15%, 10%, 5%
 * Flights from 5 different airfields, 10, 15, 20, 30, 50, ...
 * Spending 30min below 400m AGL, 45min, 60min, 90min, 120min, 180min, ...
+
+### Official FAI achievements:
+
+* Silver-C: Altitude gain over 1000m, Declared 1-leg Distance over 50km, Duration over 5h
+* Gold-C: Altitude gain over 3000m, Declared ?-leg Distance over 300km, Duration over 5h
 
 ----
 
