@@ -24,13 +24,13 @@ Here are two lists of ideas how these achievements could look like:
 * Flights from 5 different airfields, 10, 15, 20, 30, 50, ...
 * Spending 30min below 400m AGL, 45min, 60min, 90min, 120min, 180min, ...
 
-### Official FAI achievements:
+### Official FAI badges:
 
-* Silver-C: Altitude gain over 1000m, Declared 1-leg Distance over 50km, Duration over 5h
-* Gold-C: Altitude gain over 3000m, Declared ?-leg Distance over 300km, Duration over 5h
-* Distance Diamond: Silver-C, Declared ?-leg Distance over 500km
-* Target (?) Diamond: Silver-C, Declared 2-leg or 3-leg Distance over 300km
-* Altitude Diamond: Silver-C, Altitude gain over 5000m
+* Silver Badge: Altitude gain over 1000m, 1-leg Distance over 50km, Duration over 5h
+* Gold Badge: Altitude gain over 3000m, Declared 6-leg Distance over 300km, Duration over 5h
+* Free Distance Diamond: Silver-C, 6-leg Distance over 500km
+* Goal Distance Diamond: Silver-C, Declared 2-leg or 3-leg Distance over 300km
+* Height Diamond: Silver-C, Altitude gain over 5000m
 
 ----
 
