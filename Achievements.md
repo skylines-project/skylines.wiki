@@ -1,15 +1,17 @@
 The idea is to introduce achievements into SkyLines. A pilot can unlock those by several actions either in-flight or by interacting with the SkyLines platform. The reason for adding these achievements is to increase cross-country flight motivation and SkyLines adoption by providing something like a checklist of things that you haven't done before.
 
+----
+
 Here are two lists of ideas how these achievements could look like:
 
-SkyLines related:
+### SkyLines related:
 
 * Using Live Tracking for the first time, 3rd time, 5th, 10th, ...
 * Uploading your first IGC file, your 3rd, your 5th, 10th, ...
 * Adding comments (might lead to misuse and spam...)
 * Having your first follower, 3rd, 5th, 10th, ...
 
-Flight related:
+### Flight related:
 
 * (Final) glide of more than 10km, 20km, 30km, 50km, 75km, 100km
 * 6-leg Distance of more than 50km, 100km, 200km, 300km, 500km, 750km, 1000km
@@ -19,5 +21,7 @@ Flight related:
 * Circling percentage on a long flight (> 300km) under 30%, 25%, 20%, 15%, 10%, 5%
 * Flights from 5 different airfields, 10, 15, 20, 30, 50, ...
 * Spending 30min below 400m AGL, 45min, 60min, 90min, 120min, 180min, ...
+
+----
 
 Feel free to add more items to the list if you have good ideas!
