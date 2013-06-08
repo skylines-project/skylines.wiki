@@ -24,7 +24,6 @@ Here are two lists of ideas how these achievements could look like:
 * Flights from 5 different airfields, 10, 15, 20, 30, 50, ...
 * Spending 30min below 400m AGL, 45min, 60min, 90min, 120min, 180min, ...  
   (this might be too easy in mountains and too dangerous in plainlands though)
-* 1st, 3rd, 10th time landing out :)
 
 ### Official FAI badges:
 
