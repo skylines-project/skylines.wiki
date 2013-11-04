@@ -6,10 +6,14 @@ Here are two lists of ideas how these achievements could look like:
 
 ### SkyLines related:
 
-* Using Live Tracking for the first time, 3rd time, 5th, 10th, ...
+* Using Live Tracking for the first time, 3rd time, 5th, 10th, ... (how to avoid tracking "on ground" ?)
 * Uploading your first IGC file, your 3rd, your 5th, 10th, ...
 * Adding comments (might lead to misuse and spam...)
 * Having your first follower, 3rd, 5th, 10th, ...
+
+* Recieve comments 10,25,50...
+* Create the account of a (your) club
+
 
 ### Flight related:
 
@@ -26,6 +30,22 @@ Here are two lists of ideas how these achievements could look like:
   (this might be too easy in mountains and too dangerous in plainlands though)
 * Flying 5, 10, 15, 20, ... different plane types
 * Flying over 25, 50, 75, 100, 150, ... hours on one plane type
+
+* Starting Flights from 21,2,5,10 different countries
+* Starting Flights on 1-5 continents (Europe, Asia, NorthAM, South AM, Oceania)
+* Flying as a copilot for 25, 50, 75, 100, 150... hours
+* Perform an outlanding closer than 5 km to an airfield 1,2,5...
+* Flying a total time as PIC 25, 50, 75, 100, 150, 250, 500, 750... hours
+* Log a total distance of 500, 1000, 2500, 5000, 7500, 10000, 25000, 50000, 75000, 100000km .....
+* First time reach an average speed of (min 100km??) 75,80,90,100,110,125km/h
+
+### Yearly Achievements
+
+* Perform 5,10,15,25,50 flights in one year/season
+* Reach an average speed of 75,80,90,100,110,125km/h for one year
+* Fly a total of 25, 50, 75, 100, 150, 250,... hours in one year
+* Fly a total of 500, 1000, 2500, 5000, 7500, 10000, 25000, 50000,... km in one year
+
 
 ### Official FAI badges:
 
