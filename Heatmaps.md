@@ -12,7 +12,7 @@ Example:
 * What flights did our club members perform in 2012 season?
 --> You recieve a map with all flight of the club members in 2012
 
-### Necessary filtering optons:
+### Necessary filtering options:
 
 
 * Time(span)
