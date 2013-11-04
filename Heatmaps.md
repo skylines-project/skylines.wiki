@@ -24,6 +24,6 @@ Example:
 
 
 
-Below a link tosome example for a heatmap tool:
+Below a link as an example for a heatmap "tool":
 
 [http://www.patrick-wied.at/static/heatmapjs/](http://www.patrick-wied.at/static/heatmapjs/)
