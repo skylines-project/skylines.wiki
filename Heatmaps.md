@@ -27,4 +27,4 @@ Below a link as an example for a heatmap "tool":
 
 [http://www.patrick-wied.at/static/heatmapjs/](http://www.patrick-wied.at/static/heatmapjs/)
 
-* Interesting example for what I mean is [http://xcplanner.appspot.com/](http://xcplanner.appspot.com/) on the right hand side under thermals click on the + and you can see the skyways. Check the alps region! Thats exactly what I mean !
+* Interesting example for what I mean is [http://xcplanner.appspot.com/](http://xcplanner.appspot.com/) on the right hand side under thermals click on the + and you can see the skyways. Thats exactly what I mean !
