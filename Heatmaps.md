@@ -1,8 +1,7 @@
 ### Introduce Heatmaps to Syklines
 
-We know the display from football matches or even the OLC-League-report, where all flights are displayed with thier tracks. The flight data could be displayed in such a way. By Introducing some smart filter options, one could get nice information out of that tool.
-
--I assume different ways of displaying are possible. As the heatmap will higlight the areas with high activity. Maybe also different options are possible to recieve only anormal mappng of all flight pathes.
+We know the display from football matches or even the OLC-League-report, where all flights are displayed with thier tracks. The flight data could be displayed in such a way. By introducing some smart filter options, one could get nice information out of that tool.
+I assume different ways of displaying are possible. As the heatmap will higlight the areas with high activity. Maybe also different options are possible to recieve only anormal mapping of all flight pathes.
 
 Example: 
 
