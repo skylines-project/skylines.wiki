@@ -14,7 +14,6 @@ Here are two lists of ideas how these achievements could look like:
 * Recieve comments 10,25,50...
 * Create the account of a (your) club
 
-
 ### Flight related:
 
 * (Final) glide of more than 10km, 20km, 30km, 50km, 75km, 100km
