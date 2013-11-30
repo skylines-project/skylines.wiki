@@ -4,7 +4,7 @@ This page can be used for brain storming about new types of widgets. If you have
 
 ## Latest Flights
 
-A table of the latest *n* flights of a club or user.
+A table of the latest *n* flights of a club, user or airfield.
 
 ## Live Tracking Status
 
