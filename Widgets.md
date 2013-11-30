@@ -9,3 +9,7 @@ A table of the latest *n* flights of a club, user or airfield.
 ## Live Tracking Status
 
 Some form of indicator that shows if the user or any members of the club are currently using live tracking.
+
+## Live Tracking - planes around the airfield
+
+List of planes which are right now near our airfield.
