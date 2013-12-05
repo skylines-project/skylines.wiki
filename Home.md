@@ -7,3 +7,4 @@ Current documented ideas:
 * [Achievements](https://github.com/skylines-project/skylines/wiki/Achievements)
 * [Heatmaps](https://github.com/skylines-project/skylines/wiki/Heatmaps)
 * [Widgets](https://github.com/skylines-project/skylines/wiki/Widgets)
+* [3D Playback](https://github.com/skylines-project/skylines/wiki/3D-IGC-Flight-Replay-using-Google-Earth-Plugin)
