@@ -12,4 +12,5 @@ Some form of indicator that shows if the user or any members of the club are cur
 
 ## Live Tracking - planes around the airfield
 
-List of planes which are right now near our airfield.
+1. List of planes which are right now near our airfield.
+2. List of planes that launched from the selected airfield (since after 3-4hr they will likely be closer to another airfield)
