@@ -14,3 +14,7 @@ Some form of indicator that shows if the user or any members of the club are cur
 
 1. List of planes which are right now near our airfield.
 2. List of planes that launched from the selected airfield (since after 3-4hr they will likely be closer to another airfield)
+
+## Destination News-Stream
+
+It would be nice to have the former Destination News-Stream as originally provided by Turbo87. This would bring a competition to the club-members to fly cross-country. Depending on new flights of the club, there could be a newsstream and ranking generated. I reffer to the destination as formerly provided via http://webbuster.dyndns.info/.
