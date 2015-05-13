@@ -1,4 +1,4 @@
-We use Skylines tracking more and more for XC paragliding in our club (augredelair). Of course, outlanding is part of the game ;-) However, people following flights on screens quite regularly get nervous when seeing a non-moving track, or worse, very little movements on the same area... Which could be outlanding, with our without problem.
+We use Skylines tracking more and more for XC paragliding in our club (augredelair). Of course, outlanding is part of the game ;-) However, people following flights on screens quite regularly get nervous when seeing a non-moving track, or worse, very little movements on the same area... Which could be outlanding, with or without problem.
 
 To partially answer the question "is she/he OK?", what about adding an additional trigger in the code so that 3 optional buttons could be added on the app interfaces (on XCSoar, Skylinestracker, TopHat, whatever...)?
 
